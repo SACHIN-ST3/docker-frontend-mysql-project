@@ -85,15 +85,11 @@ root
 
 ## **✅ Step 3: Create Table (IMPORTANT)**
 
-**CREATE TABLE users (**
-
-** id INT AUTO_INCREMENT PRIMARY KEY,\*\*
-
- ** name VARCHAR(100), **
-
-\*\* email VARCHAR(100)\*\*
-
-**);**
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100),
+  email VARCHAR(100)
+);
 
 ---
 
