@@ -64,33 +64,34 @@ cd docker-frontend-mysql-project
 ---
 
 ### **2️⃣ Start Containers**
-
+```
 docker-compose up -d --build
-
- 
+```
 
 Copy MySQL container ID:
-
+```
+docker ps
+```
+```
 docker exec -it <container_id> mysql -u root -p
+```
+Password:  root
 
-Password:
-
-root
 
 ## **✅ Step 2: Select Database**
-
-**USE testdb;**
-
+```
+USE testdb;
+```
 ---
 
 ## **✅ Step 3: Create Table (IMPORTANT)**
-
+```
 CREATE TABLE users (
   id INT AUTO_INCREMENT PRIMARY KEY,
   name VARCHAR(100),
   email VARCHAR(100)
 );
-
+```
 ---
 
 ### **3️⃣ Open Application**
@@ -110,22 +111,24 @@ http://localhost:8080
 ---
 
 ### **5️⃣ Verify Data in MySQL**
-
+```
 docker ps
-
+```
 Copy MySQL container ID:
+```
+docker exec -it <container_id\> mysql -u root -p
+```
+Password:  root
 
-docker exec \-it \<container\_id\> mysql \-u root \-p
 
-Password:
-
-root
 
 Then run:
-
-USE testdb;  
-SELECT \* FROM users;
-
+```
+USE testdb;
+```
+``` 
+SELECT * FROM users;
+```
 ---
 
 ## **🔄 Stop Project**
